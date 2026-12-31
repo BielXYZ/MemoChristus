@@ -1,0 +1,28 @@
+{
+  "name": "memochristus",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node scripts/offline.mjs && node scripts/standalone.mjs",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.ts",
+    "test:offline": "node tests/offline.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.2.5",
+    "@fontsource-variable/lora": "^5.2.5",
+    "lucide-react": "^0.560.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.1.1",
+    "playwright": "^1.62.1",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.0"
+  }
+}

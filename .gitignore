@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+*.log
+.test-output
+MemoChristus.html
+Abrir-no-celular.png
+.env
+.env.*
