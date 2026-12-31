@@ -1,9 +1,9 @@
 import { ArrowRight, Check, CircleHelp, Flame, Layers, Target } from 'lucide-react'
-import { allCards, cardId, streak } from './practice'
-import { decks } from './collections'
-import { topics } from './questions'
-import { art, Meter } from './common'
-import { useSession } from './session'
+import { allCards, learnedCount, streak } from '../state/practice'
+import { decks } from '../data/collections'
+import { topics } from '../data/questions'
+import { art, Meter } from '../components/common'
+import { useSession } from '../state/session'
 
 const dateLabel = (day: number, options: Intl.DateTimeFormatOptions) =>
   new Date(day * 86400000).toLocaleDateString('pt-BR', {...options, timeZone:'UTC'})
@@ -42,7 +42,7 @@ export function Progress() {
       <div className="panel">
         <h2>Memorização</h2>
         {decks.map(d => {
-          const n = d.cards.filter((_,i) => learned.includes(cardId(d.id,i))).length
+          const n = learnedCount(d, learned)
           return <a key={d.id} href={'#estudo/'+d.id} className="small-deck">
             <img src={art(d.id)} alt=""/>
             <div><div className="between"><strong>{d.title}</strong>{n}/{d.cards.length}</div>

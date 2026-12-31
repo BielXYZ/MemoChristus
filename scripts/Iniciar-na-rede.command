@@ -1,5 +1,5 @@
 #!/bin/zsh
-cd -- "${0:A:h}" || exit 1
+cd -- "${0:A:h:h}" || exit 1
 export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
 echo "MemoChristus"
 echo "No celular, use o mesmo Wi-Fi do Mac e abra o endereço indicado em Network."

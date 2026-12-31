@@ -7,7 +7,7 @@ const packages = ['react', 'react-dom', 'scheduler', 'lucide-react', '@fontsourc
 const licenses = packages.map(name => name + '\n\n' + readFileSync('node_modules/' + name + '/LICENSE', 'utf8'))
 writeFileSync('dist/licencas.txt', licenses.join('\n\n'))
 
-const worker = readFileSync('src/sw.js', 'utf8')
+const worker = readFileSync('src/offline/sw.js', 'utf8')
 const files = readdirSync('dist', {withFileTypes: true, recursive: true})
   .filter(entry => entry.isFile())
   .map(entry => relative('dist', join(entry.parentPath, entry.name)).split(sep).join('/'))

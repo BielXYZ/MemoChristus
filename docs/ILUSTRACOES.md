@@ -4,7 +4,7 @@ A ferramenta integrada de geração de imagens criou quatro ilustrações origin
 
 ## Versículo do dia
 
-[Pastor no vale](public/art/pastor.webp)
+[Pastor no vale](../public/art/pastor.webp)
 
 ```text
 Use case: illustration-story. A gorgeous full bleed ultra-wide panoramic landscape illustration for the background of a Scripture reading banner. Aspect ratio 3:1, as wide as possible. No typography. Art directed contemporary gouache on warm textured paper, midcentury storybook landscape print for adults, painterly handmade strokes and softly grained, boldly simplified curving shapes, expressive details. Rich honey gold light, pale apricot cream sky, muted olive and sage greens, dusty blue distant mountain silhouettes, terracotta accents. Quiet wonder and peace.
@@ -13,7 +13,7 @@ Composition is asymmetric. The left 42 percent of the ENTIRE canvas is soft empt
 
 ## Atividades
 
-[Bíblia](public/art/quiz.webp) e [cartões](public/art/cartoes.webp), com transparência.
+[Bíblia](../public/art/quiz.webp) e [cartões](../public/art/cartoes.webp), com transparência.
 
 ```text
 Use case: illustration-story. An illustration sprite sheet asset on a transparent background for a Bible study app, wide 2:1 aspect. TWO entirely separate and complete spot illustrations floating SIDE BY SIDE at the same size, one in each square half, both centered with clear padding around them and a clear gap down the middle. These are charming premium dimensional storybook objects, in painterly gouache and colored pencil on grainy paper, contemporary midcentury hand-painted editorial style for adults, with subtle details, organic shape, warm sunny light, authentic handmade hatching. Neat silhouettes. Terracotta, warm honey, olive and deep forest green and ivory.
@@ -24,7 +24,7 @@ Separate independent illustrations. Subtle hand painted contact shadows immediat
 
 ## Capas
 
-[Os 10 Mandamentos](public/art/mandamentos.webp), [Salmo 23](public/art/salmo.webp), [O Pai Nosso](public/art/oracao.webp), [O fruto do Espírito](public/art/fruto.webp), [As bem-aventuranças](public/art/bem-aventurancas.webp) e [Versículos essenciais](public/art/versiculos.webp).
+[Os 10 Mandamentos](../public/art/mandamentos.webp), [Salmo 23](../public/art/salmo.webp), [O Pai Nosso](../public/art/oracao.webp), [O fruto do Espírito](../public/art/fruto.webp), [As bem-aventuranças](../public/art/bem-aventurancas.webp) e [Versículos essenciais](../public/art/versiculos.webp).
 
 ```text
 Use case: illustration-story. Landscape cover art atlas. A precise grid of SIX equally sized full-bleed scenic illustrations in TWO columns and THREE rows. Canvas aspect ratio 4:3 overall. Each individual panel is a wide panoramic 2:1 horizontal frame. They abut exactly, meet edge to edge, NO gutters, NO frames NO borders. Keep central subject of each in center of its own scene. A series of six beautiful iconic biblical landscapes in the same sophisticated painterly gouache style. Luminous mid-century editorial storybook illustration, expressive opaque textured brush strokes on grainy paper, harmonious earthy color, bright and warm. Rich atmosphere and depth. Each looks like a lovingly crafted vintage travel print, for grown ups, rich in elegant natural details and simple strong forms. No typography anywhere.
@@ -39,7 +39,7 @@ Strictly 2 by 3 grid, no frames, no lettering, no text anywhere.
 
 ## Perfis
 
-[Perfil 1](public/art/perfil-0.webp), [perfil 2](public/art/perfil-1.webp), [perfil 3](public/art/perfil-2.webp) e [perfil 4](public/art/perfil-3.webp).
+[Perfil 1](../public/art/perfil-0.webp), [perfil 2](../public/art/perfil-1.webp), [perfil 3](../public/art/perfil-2.webp) e [perfil 4](../public/art/perfil-3.webp).
 
 ```text
 Use case: illustration-story. A perfectly square avatar sprite sheet made of four equal square portraits, a 2 by 2 grid, touching edge to edge. Four friendly illustrated profile pictures for users in a Bible app. Bold mature, charming and simple flat gouache editorial illustration, warm earthy colors, crisp shapes with slight grain, soft paper texture, modern picture book illustration. Center each character's head inside its own square with a little room over head and shoulders at bottom, all at the same size. Bust portraits facing slightly left, natural warm smiles, kind simple eyes. Simple solid pastel color backgrounds. No borders, no circles, no lettering or text.

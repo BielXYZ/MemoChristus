@@ -1,9 +1,9 @@
 import { useRef, useState } from 'react'
 import { ArrowRight, Check, CircleCheck, CircleX, Eye, Layers, Lightbulb, RotateCcw, Star } from 'lucide-react'
-import { quoted, word, type Deck } from './collections'
-import { cardId, gradeCard, newStudy, normalize } from './practice'
-import { Back, Meter, plural, Reference, SaveButton } from './common'
-import { useSession } from './session'
+import { quoted, word, type Deck } from '../data/collections'
+import { cardId, gradeCard, newStudy, normalize } from '../state/practice'
+import { Back, Meter, plural, Reference, SaveButton } from '../components/common'
+import { useSession } from '../state/session'
 
 export function StudySession({deck}: {deck: Deck}) {
   const {data, setData, day} = useSession()

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { CircleCheck, CloudDownload, WifiOff } from 'lucide-react'
-import { useSession } from './session'
+import { useSession } from '../state/session'
 
 type Status = 'preparing' | 'ready' | 'failed'
 export function OfflineStatus() {

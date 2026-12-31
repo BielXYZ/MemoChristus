@@ -1,7 +1,7 @@
 import { useEffect, useRef, type ReactNode } from 'react'
 import { ArrowLeft, Bookmark, ExternalLink, X } from 'lucide-react'
-import { scriptureUrl, type Passage } from './collections'
-import { useSession } from './session'
+import { scriptureUrl, type Passage } from '../data/collections'
+import { useSession } from '../state/session'
 
 // O pacote de arquivo único inclui as imagens no próprio HTML.
 declare global { interface Window { memoArt?: Record<string, string> } }

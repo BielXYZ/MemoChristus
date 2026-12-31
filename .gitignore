@@ -1,9 +1,13 @@
-node_modules
-dist
-.DS_Store
+# Dependências e saídas de compilação
+node_modules/
+dist/
+/MemoChristus.html
+
+# Testes e arquivos locais
+.test-output/
+playwright-report/
+test-results/
 *.log
-.test-output
-MemoChristus.html
-Abrir-no-celular.png
+.DS_Store
 .env
 .env.*

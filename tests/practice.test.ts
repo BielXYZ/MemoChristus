@@ -1,10 +1,11 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { decks, plain, verses, word } from '../src/collections.ts'
-import { questions, topics } from '../src/questions.ts'
+import { decks, plain, verses, word } from '../src/data/collections.ts'
+import { questions, topics } from '../src/data/questions.ts'
 import {
-  allCards, answerRound, createRound, gradeCard, newData, newStudy, normalize, streak, today, verseOfDay, type Data
-} from '../src/practice.ts'
+  allCards, answerRound, createRound, gradeCard, learnedCount, newData, newStudy,
+  normalize, streak, today, verseOfDay, type Data
+} from '../src/state/practice.ts'
 
 test('todas as coleções têm referências e exatamente uma lacuna por cartão', () => {
   assert.equal(decks[0].cards.length, 10)
@@ -45,11 +46,15 @@ test('a última resposta registra o resultado uma vez e repetir erros usa só os
   assert.deepEqual(createRound(1,2,ids).items.map(i => i.id).sort(), ids.sort())
 })
 test('um cartão revisto várias vezes é contado uma só vez e pode voltar para revisão', () => {
+  const salmo = decks.find(deck => deck.id === 'salmo')!
   let data = gradeCard(newData(),'salmo',newStudy([0,1]),true,1)
   data = gradeCard(data,'salmo',newStudy([0,1]),true,2)
   assert.deepEqual(data.learned,['salmo/0'])
+  assert.equal(learnedCount(salmo, data.learned), 1)
+  assert.equal(learnedCount(decks[0], data.learned), 0)
   data = gradeCard(data,'salmo',newStudy([0,1]),false,3)
   assert.deepEqual(data.learned,[])
+  assert.equal(learnedCount(salmo, data.learned), 0)
   assert.deepEqual(data.study.salmo.missed,[0])
   assert.deepEqual(data.days,[1,2,3])
 })

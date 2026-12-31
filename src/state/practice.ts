@@ -1,5 +1,5 @@
-import { decks, verses } from './collections.ts'
-import { questions } from './questions.ts'
+import { decks, verses, type Deck } from '../data/collections.ts'
+import { questions } from '../data/questions.ts'
 
 export interface Round {
   topic: number
@@ -38,10 +38,10 @@ export function streak(days: number[], day: number) {
   while (activity.has(end--)) count++
   return count
 }
-export function practiced(data: Data, day: number) {
+function practiced(data: Data, day: number) {
   return data.days.includes(day) ? data.days : [...data.days, day]
 }
-export function shuffle<T>(input: T[]) {
+function shuffle<T>(input: T[]) {
   const copy = input.slice()
   for (let i = copy.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1))
@@ -67,6 +67,11 @@ export function answerRound(data: Data, answer: number, day: number): Data {
 
 export const newStudy = (queue: number[]): Study => ({queue, index: 0, missed: []})
 export const cardId = (id: string, i: number) => id + '/' + i
+
+export function learnedCount(deck: Deck, learned: string[]) {
+  return deck.cards.filter((_, i) => learned.includes(cardId(deck.id, i))).length
+}
+
 export function gradeCard(data: Data, id: string, current: Study, learned: boolean, day: number) {
   const i = current.queue[current.index]
   if (i == null) return data

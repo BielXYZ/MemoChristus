@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from 'react'
 import { ArrowRight, BookOpen, Check, CircleCheck, CircleX, Landmark, RotateCcw, ScrollText, Shuffle, BookMarked, Trophy, X } from 'lucide-react'
-import { questions, topics } from './questions'
-import { answerRound, correctCount, createRound, type Round } from './practice'
-import { art, Back, Meter, Modal, Reference } from './common'
-import { useSession } from './session'
+import { questions, topics } from '../data/questions'
+import { answerRound, correctCount, createRound, type Round } from '../state/practice'
+import { art, Back, Meter, Modal, Reference } from '../components/common'
+import { useSession } from '../state/session'
 
 const topicIcons = [Shuffle, BookMarked, Landmark, BookOpen, ScrollText]
 
